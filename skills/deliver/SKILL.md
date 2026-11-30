@@ -46,3 +46,22 @@ through Git LFS** (the project's `.gitattributes` already routes mp3, wav, mp4, 
 
 See `${CLAUDE_PLUGIN_ROOT}/references/credits-and-licenses.md`. Draft the posting copy (LinkedIn, X) for the
 director, with the credits; they post it.
+
+## The posting copy
+
+- **Tell the story behind the video, with irony.** A caption that listed the projects was rejected ("I want the video
+  to go viral"); the one posted was an ironic cover letter about a job hunt. Offer three options with a
+  recommendation; the director often rewrites one, then only the English and the links change.
+- **The first line is the hook**: LinkedIn shows about two lines before "…see more".
+- **No outside links in the post body.** LinkedIn reportedly shows posts with outside links to fewer people: the links
+  go in the first comments, and the end card says "LINK IN THE COMMENTS ↓". Write each comment to its own file next
+  to the post text.
+- **Tags are typed, not pasted**: the director types each @name in the editor and picks it from the list.
+- **The first hours**: reply to every comment with a sentence; ask a few colleagues to comment, not only react.
+
+## After posting: metrics (checkpoint F)
+
+Ask for the post's analytics 24 h and 7 days after posting. Write them to the project's `metrics.md` (impressions,
+reach, share outside the network, video views, average watch time against the length, profile visits, followers,
+reactions, comments, reposts), name the shot at the average watch time (`studio sheet`), and add a row to
+"Performance" in `${CLAUDE_PLUGIN_ROOT}/references/lessons.md`. If a rule there no longer holds, change the rule.

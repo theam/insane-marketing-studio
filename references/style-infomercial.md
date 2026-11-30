@@ -5,6 +5,9 @@ absurd, nerdy, cheap on purpose, and precise underneath: every gag lands on its 
 
 ## Structure
 
+0. **The cold open (0-3 s)**: the hero (the person, the product, the mascot) and a one-line premise in big text on
+   the first frame ("MY CV WASN'T WORKING, SO I MADE AN INFOMERCIAL"). The feed plays it muted: the screen alone must
+   say who this is about and why it exists.
 1. **The problem**, the viewer's, played big, in **black and white on a grey studio set**, to sad detuned muzak.
 2. **"There has to be a better way!"** (a record scratch, the music stops).
 3. **"Introducing…"** → the name **on fire**, its name repeated at every edge in party colours, explosions, a flash.
@@ -14,8 +17,13 @@ absurd, nerdy, cheap on purpose, and precise underneath: every gag lands on its 
 5. **"But wait, there's more!"** (optional).
 6. **The offer**: "How much would you pay? A thousand dollars? A TRILLION DOLLARS?" — the price tag flips, explodes
    on a laser show — "It's free." — a red slash and a FREE stamp.
-7. **The call to action**, then a deadpan disclaimer: "Results not typical."
-8. **The end card**: the name, the URL, the credits; fade; full black.
+7. **The call to action**, then a deadpan disclaimer: "Results not typical." A fast legal line read at 1.7-1.9×, with
+   fine print scrolling in a black band at the bottom (a drug-ad parody), makes a good last gag.
+8. **The end card**: the name, where the link is ("LINK IN THE COMMENTS ↓" on LinkedIn, "LINK IN BIO" on Instagram;
+   nobody can click a URL in a video), the credits; fade; full black.
+
+**Timing** (from a post's analytics, see `lessons.md`): the hero and the premise on screen before 3 s; the best gag
+before 15 s; 30 s for the post.
 
 ## Look
 

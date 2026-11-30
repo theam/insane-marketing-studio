@@ -32,9 +32,21 @@ Then run `studio voice --dry-run` (characters per take: the ElevenLabs cost) and
 estimated length). Fast infomercial narration runs about 3.5 words a second after the tempo stretch; a calm explainer
 about 2.4.
 
+## The first 15 seconds (from a post's analytics)
+
+Viewers of a 47 s video watched 17 s on average, and its hero first appeared at 11.8 s. Write for that viewer:
+
+1. **The cold open (0-3 s) names the hero and why the video exists**, as text on screen: the feed is muted. Use the
+   brief's "why now".
+2. **The problem is two lines at most.**
+3. **The best gag lands before 15 s.** Move it forward; don't save it for the offer.
+4. **30 s for the post** (about 100 words at the fast tempo). Cut a feature before you cut a gag.
+5. **Features generic, results specific.** "Made it crystal clear! 10K+ users!" lands; "an eligibility meter shows your
+   chances first" needs context the viewer doesn't have.
+
 ## What makes the infomercial script work (from the director's notes on Shepherdr)
 
-- **Infomercial structure:** the problem (the viewer's, played big) → "there has to be a better way" → "Introducing…"
+- **Infomercial structure:** the cold open (the hero and why) → the problem (the viewer's, played big) → "there has to be a better way" → "Introducing…"
   → how it works, one feature per line → "But wait, there's more!" → the offer and the price gag → the call to action →
   a deadpan disclaimer ("Results not typical").
 - **Open on a hook** and the viewer's own problem. Self-aware is good: "Are you fed up with AI psychosis?"

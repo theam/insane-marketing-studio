@@ -27,11 +27,12 @@ or the full connector (see `${CLAUDE_PLUGIN_ROOT}/references/elevenlabs-mcp.md`)
 Ask all of these in **one** message, numbered, each with a default they can accept by saying "defaults". Skip any the
 request already answers.
 
-1. **What is it for, and where will it be posted?** (Default: LinkedIn and X, 16:9, plus a 30-40 s social cut.)
+1. **What is it for, and where will it be posted?** (Default: LinkedIn and X, 16:9, plus a 20-30 s social cut.)
 2. **Style:** the infomercial (frantic, absurd, Impact meme type, fire, explosions, the price gag) or the calm
    explainer? (Default: infomercial.)
 3. **The one thing viewers must remember**, and the call to action (a URL, a name, "come to the event").
-4. **Length.** (Default: infomercial 30-60 s; explainer 60-90 s. Never longer than 2:30.)
+   Also ask **why it is posted now** (a launch, a job hunt, an event): the cold open and the caption use it.
+4. **Length.** (Default: infomercial 30 s for the post, 45 s at most; explainer 60-90 s. Never longer than 2:30.)
 5. **Tone tags**, a few words. (Default infomercial: frantic, absurd, nerdy. Explainer: calm, clear, warm.)
 6. **Real people, brands, products or screens** to show? Photos of real people only under a licence that allows it,
    credited; internal screens only anonymized. (Default: none.)
@@ -59,6 +60,7 @@ entry; never edit an old one.
 | 9 | Mix, render, master, checks | **mix-and-master**, **motion-and-render** | **D · v1:** a contact sheet of the cut and the MP4 opened in QuickTime. "Accept, or what's wrong?" |
 | 10 | Social cut and covers | **social-cut-and-covers** | |
 | 11 | Delivery: repository, release, credits, posting copy | **deliver** | **E · Deliver:** ask before creating any repository or publishing anything |
+| 12 | Metrics: the post's analytics after 24 h and 7 days | **deliver** | **F · Metrics:** "Send me the analytics screenshot?" |
 
 - **Keep the video rendering end to end at every stage.** The starter page renders before any voice exists
   (placeholder timing); plates stand in for missing clips. Never wait for every asset to show something.
@@ -70,6 +72,9 @@ entry; never edit an old one.
 - **Every round ends with a report** in `log.md` and in chat: what changed (and whose note it answers), known gaps, and
   spend this round (from each service's own estimate; say which numbers are estimates).
 - **A new version of an approved video goes in a new folder**; never overwrite the approved one.
+- **Design for the muted feed.** LinkedIn, X and Instagram play video without sound. The hero (the person, the
+  product, the mascot) and the premise are on screen in the first 3 seconds, and the best gag lands before 15 s. See
+  "Performance" in `${CLAUDE_PLUGIN_ROOT}/references/lessons.md`.
 
 ## 3 · Rules that are never broken
 

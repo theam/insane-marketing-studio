@@ -79,9 +79,11 @@ CALM.push([c('free'), c('final')]);
 sfx(c('pay'), 'drumroll'); sfx(W('thousand', 1), 'cash-register'); sfx(W('free', 1), 'stamp');
 
 // 5 · Close: the end card, with the credits the video needs. The bed's finale plays under it.
+// No URL on the card (nobody can click it): say where the link is. ?bio renders the Instagram version.
+const LINK = location.search.includes('bio') ? 'LINK IN BIO' : 'LINK IN THE COMMENTS ↓';
 endCard(c('final'), 'rainbow', {
   logo: null, title: 'THE PRODUCT!',
-  lines: ['theproduct.example', '*Results not typical.'],
+  lines: [LINK, '*Results not typical.'],
   credits: window.PROJECT.credits || [],
   rainNames: ['kit:rubber-duck', 'kit:crown', 'kit:coffee-cube'],
 });
