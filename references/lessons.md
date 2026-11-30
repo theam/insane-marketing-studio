@@ -111,6 +111,34 @@ log.
 - **A making-of remixes a song's stems in whole bars on its downbeats.** Making-ofs show the prompts, lightly cleaned
   up.
 
+## Performance (what the posts measured)
+
+One row per posted video. One post is one data point: each rule here is a hypothesis to check against the next post's
+numbers (`deliver`, checkpoint F).
+
+| Video | Platform, age | Avg watch / length | Hero first on screen | Outside the network | Views → profile visits |
+|---|---|---|---|---|---|
+| A designer's job-hunt infomercial (made with a fork of the kit) | LinkedIn, first hours, 2026-11-30 | 17 s / 47 s | 11.8 s | 56 % of impressions | 77 → 3 |
+
+- **The feed distributed it**: most impressions came from outside the poster's network.
+- **Most viewers left before the best gags**: at 17 s the video was on its first feature; the price gag (30 s) and the
+  fast legal line (39 s) played to a minority.
+- **The hero came too late**: for 12 s a muted viewer saw a generic ad.
+- **Views didn't turn into visits.**
+
+The rules it gave: the hero and the premise on screen in the first 3 s; the best gag before 15 s; 30 s for the post;
+the caption tells the story behind the video; links in the comments, and the end card says so.
+
+## Production notes (from the same video)
+
+- **`studio fit-music` only stretches.** When a section must shrink by more than 10 %, cut the same take instead
+  (`atrim` to the new span, a 0.15 s fade at the join). When the last section must grow, play it at 1.0× and let it
+  fade under the last line: a dry legal line at the end sounds right.
+- **The fast legal line**: `chunk_tempo` 1.95 made Scribe hear "renamed layers" as "grinning players"; 1.7 for a long
+  sentence and 1.9 for a short one passed. Check every fast line with `studio scribe`.
+- **Fine print scrolls for exactly its line's length**: speed = (band height + text height) / line length. Text that
+  scrolls out early leaves an empty band.
+
 ## Content
 
 See content-rules.md: English on screen; full name and title on quotes; no confidential screens; licensed photos of

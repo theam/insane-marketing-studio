@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.1 · 2026-11-30 · Lessons from a post's analytics
+
+- Designed for the muted feed: a cold open (the hero and the premise on screen in the first 3 s), the best gag before
+  15 s, 30 s for the post and 20-30 s for the social cut. The brief asks why the video is posted now.
+- End cards say where the link is ("LINK IN THE COMMENTS ↓", or "LINK IN BIO" with `?bio`) instead of a URL.
+- The social cut can end on the real end card (`"card": 0`); a recipe for the 9:16 version (Instagram Reels, TikTok).
+- Posting copy: the story behind the video, the hook in the first line, links in the comments. A new checkpoint F
+  collects the post's analytics into `references/lessons.md`.
+- Production notes: cutting music instead of stretching past 10 %, the safe speed for a fast legal line, scrolling
+  fine print.
+
 ## 0.2.0 · 2026-11-20 · Insane Marketing Studio
 
 The kit goes open source under its new name.
